@@ -23,6 +23,7 @@ def create_jira_ticket(ticket):
         print("Account ID:", account_id)
 
     description = build_jira_description(ticket)
+    print("Project Key received from Groq:", ticket["project_key"])
 
     headers = {
         "Accept": "application/json",
