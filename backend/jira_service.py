@@ -60,7 +60,8 @@ def create_jira_ticket(ticket):
 
     if response.status_code != 201:
         print("Ticket Creation Failed")
-        print(response.json())
+        print("Jira Status Code:", response.status_code)
+        print("Jira Response:", response.text)
         return None
     
     print("Ticket Created Successfully")
