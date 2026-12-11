@@ -43,7 +43,7 @@ Rules:
 Default Values:
 
 - If project is not mentioned, use:
-  project_key = "SCRUM"
+  project_key = "KAN"
 
 - If issue type is not mentioned, use:
   issue_type = "Task"
@@ -70,7 +70,7 @@ assignee
 Example Output:
 
 {
-  "project_key": "SCRUM",
+  "project_key": "KAN",
   "summary": "Login page crashes after clicking Login",
   "problem": "The application crashes after the user clicks the Login button while attempting to authenticate.",
   "steps_to_reproduce": [
